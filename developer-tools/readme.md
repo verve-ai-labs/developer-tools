@@ -114,7 +114,7 @@ After reviewing the learning materials, proceed to the following documents:
 
 | Document | Description |
 |:---|:---|
-| 📖 **[Git and GitHub Guide](./git-Guide.md)** | Introduction to Git, GitHub and essential version control commands. |
+| 📖 **[Git and GitHub Guide](./git-guide.md)** | Introduction to Git, GitHub and essential version control commands. |
 | 📋 **[Week 1 Assessment](./assessment.md)** | Practical exercises and Git and GitHub submission requirements. |
 
 ---
