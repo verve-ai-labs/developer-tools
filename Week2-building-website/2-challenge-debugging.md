@@ -23,6 +23,6 @@ Developer should:
 
 After completing this challenge, proceed to the practical project.
 
-**[➡️Portfolio Project](./portfolio.md)**
+**[➡️Portfolio Project](./3-portfolio.md)**
 
 
