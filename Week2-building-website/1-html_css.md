@@ -337,6 +337,6 @@ By the end of this module, students should be able to:
 
 After studying this guide, proceed to the practical coursework.
 
-**[➡️Debugging-Challenge](./challenge-debugging.md)**
+**[➡️Debugging-Challenge](./2-challenge-debugging.md)**
 
 Ensure you understand the commands and their purposes before completing the practical exercises.
