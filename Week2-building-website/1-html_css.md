@@ -1,5 +1,5 @@
 
-# WEEK 2 – Frontend Development - HTML5 & CSS3
+# Frontend Development - HTML5 & CSS3
 
 ## PART 1: HTML5
 
