@@ -172,4 +172,4 @@ By the end of this assignment, you should have a personal portfolio that you can
 
 After completing this challenge, proceed to the practical project.
 
-**[➡️Portfolio Deployment](./deployment.md)**
+**[➡️Portfolio Deployment](./4-deployment.md)**
