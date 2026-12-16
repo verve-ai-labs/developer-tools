@@ -8,7 +8,7 @@ You have been hired as a **Python Data Analyst Intern**. Your task is to develop
 
 ## 2. Dataset
 
-[retail_transaction.csv](./retail_transactions)
+[retail_transaction.csv](/retail_transactions)
 
 Use retail transactions dataset containing the following columns:
 
