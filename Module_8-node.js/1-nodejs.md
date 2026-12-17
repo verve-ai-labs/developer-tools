@@ -22,7 +22,9 @@ Download Node.js: [https://nodejs.org/](https://nodejs.org/)
 
 Verify installation:
 
+```
 bash node -v npm -v
+```
 
 npm (Node Package Manager): Used to install and manage project dependencies.
 
@@ -30,15 +32,20 @@ npm (Node Package Manager): Used to install and manage project dependencies.
 
 Create app.js:
 
+```
 javascript console.log(*Welcome to Node.js!*);
+```
 
 Run:
-
+```
 bash node app.js
+```
 
 ## Project Structure
 
+```
 text my-node-project/ ├── node_modules/ ├── src/ │   └── app.js ├── package.json ├── package-lock.json └── **README**.md
+```
 
 node_modules: Installed packages.
 src: Application source code.
