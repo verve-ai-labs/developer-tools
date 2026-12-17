@@ -1,9 +1,10 @@
 ## Node.js – Practical Exercises 
 
-Instructions Complete exercises in sequence. 
-Write clean and reusable code. 
-Test all implementations. 
-Upload completed work to GitHub. 
+Instructions:
+* Complete exercises in sequence.
+* Write clean and reusable code. 
+* Test all implementations. 
+* Upload completed work to GitHub. 
 
 ### Exercise 1: Node.js Basics 
 
