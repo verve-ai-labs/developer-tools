@@ -46,12 +46,13 @@ Upload completed work to GitHub.
 
 Build an Employee Management **API**.
 
-Method 	Endpoint	Function
-**GET**	/employees	Get all employees
-**GET**	/employees/:id	Get employee by ID
-**POST**	/employees	Add employee
-**PUT**	/employees/:id	Update employee
-**DELETE**	/employees/:id	Delete employee
+| Method | Endpoint | Function |
+| --- | --- | --- |
+| **GET** | /employees | Get all employees |
+| **GET** | /employees/:id | Get employee by ID |
+| **POST** | /employees | Add employee |
+| **PUT** | /employees/:id | Update employee |
+| **DELETE** | /employees/:id | Delete employee |
 
 ### Exercise 7: Database Integration
 
@@ -78,9 +79,9 @@ Requirements:
 
 ### Submission Requirements
 
-[] GitHub repository link.
-[] Complete source code.
-[] **README** with setup instructions.
-[] **API** endpoint documentation.
-[] **API** testing screenshots.
+* GitHub repository link.
+* Complete source code.
+* **README** with setup instructions.
+* **API** endpoint documentation.
+* **API** testing screenshots.
 
