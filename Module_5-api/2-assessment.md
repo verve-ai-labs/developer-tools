@@ -11,11 +11,11 @@ Create the following API endpoints:
 
 | Method | Endpoint | Description |
 |---|---|---|
-| POST | `/api/enquiries` | Create an enquiry |
-| GET | `/api/enquiries` | Retrieve all enquiries |
-| GET | `/api/enquiries/{id}` | Retrieve an enquiry |
-| PUT | `/api/enquiries/{id}` | Update an enquiry |
-| DELETE | `/api/enquiries/{id}` | Delete an enquiry |
+| POST | `/api/enquiries/create` | Create an enquiry |
+| GET | `/api/enquiries/all` | Retrieve all enquiries |
+| GET | `/api/enquiries/retrieve/{id}` | Retrieve an enquiry |
+| PUT | `/api/enquiries/update/{id}` | Update an enquiry |
+| DELETE | `/api/enquiries/delete/{id}` | Delete an enquiry |
 
 ## 2. Enquiry Data Structure
 
