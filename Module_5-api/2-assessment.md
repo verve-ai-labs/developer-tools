@@ -44,8 +44,8 @@ Each enquiry must contain:
 
 ## 4. Sample API Request
 
-**POST** `/api/enquiries`
-
+**POST** `/api/enquiries/create`
+Request Body:
 ```json
 {
     "name": "John Smith",
@@ -55,6 +55,15 @@ Each enquiry must contain:
     "message": "Interested in AI automation services."
 }
 ```
+
+Response :
+```json
+
+{
+    "id": 123456
+}
+```
+
 
 ## 5. Testing Requirements
 
