@@ -23,7 +23,7 @@ Each enquiry must contain:
 
 | Field | Type | Validation |
 |---|---|---|
-| id | Integer | Unique identifier |
+| id | Integer | Unique identifier , minimum 6 characters|
 | name | String | Required, minimum 3 characters |
 | email | Email | Valid email |
 | company | String | Required |
