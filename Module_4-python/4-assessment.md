@@ -4,9 +4,9 @@
 
 A retail company sells products online across several countries. Management wants to understand its sales performance, identify valuable customers, visualise business trends, and predict future sales.
 
-You have been hired as a **Python Data Analyst Intern**. Your task is to develop a complete data analysis and machine learning solution using Python.
+**Your task is to develop a complete data analysis and machine learning solution using Python.**
 
-## 2. Dataset
+### 2. Dataset
 
 [retail_transaction.csv](retail_transactions.csv)
 
